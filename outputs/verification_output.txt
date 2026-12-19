@@ -1,0 +1,16 @@
+=== check_lean.sh ===
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'SineBounce.monotone_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.second_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.gradient_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.schur_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.nonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.section_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBounce.affine_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== python3 -I -B verify_pc4959.py ===
+PASS   homogeneous equations and nondegenerate Legendre map
+PASS   scalar action, unique gradient sign change, bounce speed squared = -1/3
